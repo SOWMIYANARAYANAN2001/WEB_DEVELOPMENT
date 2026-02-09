@@ -1,0 +1,53 @@
+body{
+background: rgb(rgb(211, 197, 197), rgb(188, 218, 188), rgb(137, 137, 216));
+background-color: rgb(193, 193, 224);
+background-attachment: fixed;
+margin: 0;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#form{
+    width: 500px;
+    margin: 20vh auto 0 auto;
+    background-color: rgb(236, 222, 222);
+    border-radius: 5px;
+    padding: 30px;
+}
+h1{
+    text-align: center;
+    color:purple;
+}
+#form button{
+    background-color: purple;
+    color: white;
+    border: 1px solid;
+    padding: 10px;
+    margin: 20px 0px;
+    cursor: pointer;
+    font-size: 20px;
+    width:100%;
+}
+.input-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.input-group input{
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid rgb(rgb(105, 96, 164), rgb(13, 215, 13), rgb(41, 41, 186));
+}
+
+.error{
+    color: rgb(242, 18, 18);
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.input-group.success input{
+    border-color: rgb(23, 175, 56);
+}
+.input-group.error input{
+    border-color: rgb(rgb(223, 29, 29), green, blue);
+}
